@@ -1,0 +1,422 @@
+[
+    {
+        "Id": "5825dae1-bc00-4768-a13f-0247ef320d87",
+        "BranchId": "aaaaaaa1-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "ProductId": "11111111-1111-1111-1111-111111111111",
+        "Price": 1000,
+        "Stock": 10
+    },
+    {
+        "Id": "2f820e0f-5590-4c46-9864-a9a4c31f1d7c",
+        "BranchId": "aaaaaaa2-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "ProductId": "11111111-1111-1111-1111-111111111111",
+        "Price": 1050.0,
+        "Stock": 8
+    },
+    {
+        "Id": "a500b214-47fc-477a-be8c-fc031900d0d4",
+        "BranchId": "aaaaaaa3-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "ProductId": "11111111-1111-1111-1111-111111111111",
+        "Price": 950.0,
+        "Stock": 12
+    },
+    {
+        "Id": "bc793e80-3b36-415f-b55f-9e530e6eb36d",
+        "BranchId": "aaaaaaa1-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "ProductId": "22222222-2222-2222-2222-222222222222",
+        "Price": 1500,
+        "Stock": 11
+    },
+    {
+        "Id": "dabdfaad-bb8f-42f3-ba61-7630f5a0d946",
+        "BranchId": "aaaaaaa2-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "ProductId": "22222222-2222-2222-2222-222222222222",
+        "Price": 1575.0,
+        "Stock": 9
+    },
+    {
+        "Id": "bedfada0-9660-44ae-bcfd-c8762e30d8f3",
+        "BranchId": "aaaaaaa3-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "ProductId": "22222222-2222-2222-2222-222222222222",
+        "Price": 1425.0,
+        "Stock": 13
+    },
+    {
+        "Id": "e8c97e1d-c7fd-4e41-bb49-c4bbad21dbf0",
+        "BranchId": "aaaaaaa1-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "ProductId": "33333333-3333-3333-3333-333333333333",
+        "Price": 2000,
+        "Stock": 12
+    },
+    {
+        "Id": "43896afe-bdc9-4f20-a9ef-90fe7dae2f8a",
+        "BranchId": "aaaaaaa2-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "ProductId": "33333333-3333-3333-3333-333333333333",
+        "Price": 2100.0,
+        "Stock": 10
+    },
+    {
+        "Id": "7f9b153c-9f28-4285-a74b-052c05d3b729",
+        "BranchId": "aaaaaaa3-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "ProductId": "33333333-3333-3333-3333-333333333333",
+        "Price": 1900.0,
+        "Stock": 14
+    },
+    {
+        "Id": "e0227889-f6eb-4748-a9f3-6da88792cab6",
+        "BranchId": "aaaaaaa1-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "ProductId": "44444444-4444-4444-4444-444444444444",
+        "Price": 2500,
+        "Stock": 13
+    },
+    {
+        "Id": "e5c284b3-82e2-4acb-9b82-3fde1c770ff8",
+        "BranchId": "aaaaaaa2-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "ProductId": "44444444-4444-4444-4444-444444444444",
+        "Price": 2625.0,
+        "Stock": 11
+    },
+    {
+        "Id": "be76ed0f-7a27-4322-a840-8d062590de39",
+        "BranchId": "aaaaaaa3-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "ProductId": "44444444-4444-4444-4444-444444444444",
+        "Price": 2375.0,
+        "Stock": 15
+    },
+    {
+        "Id": "6b4af724-396e-4363-a4aa-79b341b2427e",
+        "BranchId": "aaaaaaa1-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "ProductId": "55555555-5555-5555-5555-555555555555",
+        "Price": 3000,
+        "Stock": 14
+    },
+    {
+        "Id": "cd7fc020-daad-440c-b723-c739cd40044f",
+        "BranchId": "aaaaaaa2-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "ProductId": "55555555-5555-5555-5555-555555555555",
+        "Price": 3150.0,
+        "Stock": 12
+    },
+    {
+        "Id": "d277991c-bbd6-4d10-aea6-6b1496822826",
+        "BranchId": "aaaaaaa3-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "ProductId": "55555555-5555-5555-5555-555555555555",
+        "Price": 2850.0,
+        "Stock": 16
+    },
+    {
+        "Id": "fbd1b64c-d605-48ca-9a38-6e0228517215",
+        "BranchId": "aaaaaaa1-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "ProductId": "66666666-6666-6666-6666-666666666666",
+        "Price": 3500,
+        "Stock": 15
+    },
+    {
+        "Id": "9b0b4756-a2d8-4ba9-9a3c-ac4d9d1aeff6",
+        "BranchId": "aaaaaaa2-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "ProductId": "66666666-6666-6666-6666-666666666666",
+        "Price": 3675.0,
+        "Stock": 13
+    },
+    {
+        "Id": "53ec077f-918c-4895-81d3-bbedb3540961",
+        "BranchId": "aaaaaaa3-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "ProductId": "66666666-6666-6666-6666-666666666666",
+        "Price": 3325.0,
+        "Stock": 17
+    },
+    {
+        "Id": "95e27300-6ddf-420a-bcf1-f19e4dfd7fab",
+        "BranchId": "aaaaaaa1-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "ProductId": "77777777-7777-7777-7777-777777777777",
+        "Price": 4000,
+        "Stock": 16
+    },
+    {
+        "Id": "6afa66bc-fed9-4557-b4bb-484d384d7386",
+        "BranchId": "aaaaaaa2-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "ProductId": "77777777-7777-7777-7777-777777777777",
+        "Price": 4200.0,
+        "Stock": 14
+    },
+    {
+        "Id": "0f02565d-709f-4e1a-9b3e-71c320742a4f",
+        "BranchId": "aaaaaaa3-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "ProductId": "77777777-7777-7777-7777-777777777777",
+        "Price": 3800.0,
+        "Stock": 18
+    },
+    {
+        "Id": "b36f06a5-38b1-4b12-9398-d4a3e324530b",
+        "BranchId": "aaaaaaa1-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "ProductId": "88888888-8888-8888-8888-888888888888",
+        "Price": 4500,
+        "Stock": 17
+    },
+    {
+        "Id": "c0818f5e-c8af-481e-a2b9-97e153bd9b0a",
+        "BranchId": "aaaaaaa2-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "ProductId": "88888888-8888-8888-8888-888888888888",
+        "Price": 4725.0,
+        "Stock": 15
+    },
+    {
+        "Id": "09e2efee-0601-4906-b1ab-cb3f8b9e5183",
+        "BranchId": "aaaaaaa3-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "ProductId": "88888888-8888-8888-8888-888888888888",
+        "Price": 4275.0,
+        "Stock": 19
+    },
+    {
+        "Id": "216d72ee-cfdd-4a8d-92f3-99271831843b",
+        "BranchId": "aaaaaaa1-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "ProductId": "99999999-9999-9999-9999-999999999999",
+        "Price": 5000,
+        "Stock": 18
+    },
+    {
+        "Id": "f4c3e501-86a2-4573-bd4b-016b73c8c70e",
+        "BranchId": "aaaaaaa2-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "ProductId": "99999999-9999-9999-9999-999999999999",
+        "Price": 5250.0,
+        "Stock": 16
+    },
+    {
+        "Id": "4f5a9c84-47b1-425b-b3e4-a55c27846539",
+        "BranchId": "aaaaaaa3-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "ProductId": "99999999-9999-9999-9999-999999999999",
+        "Price": 4750.0,
+        "Stock": 20
+    },
+    {
+        "Id": "eac0f7bc-5ae3-4465-9aed-bb70056b3da1",
+        "BranchId": "aaaaaaa1-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "ProductId": "aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "Price": 5500,
+        "Stock": 19
+    },
+    {
+        "Id": "e19fae4e-fd5b-40c7-8f72-902c786c2ac7",
+        "BranchId": "aaaaaaa2-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "ProductId": "aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "Price": 5775.0,
+        "Stock": 17
+    },
+    {
+        "Id": "92d6d770-8869-4949-ab42-7201672111ce",
+        "BranchId": "aaaaaaa3-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "ProductId": "aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "Price": 5225.0,
+        "Stock": 21
+    },
+    {
+        "Id": "d45d41e6-c45f-4da3-b90c-b44abc134953",
+        "BranchId": "aaaaaaa1-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "ProductId": "bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbbbbbb",
+        "Price": 6000,
+        "Stock": 20
+    },
+    {
+        "Id": "cb10b1f1-cdc4-4105-a6a6-90425fd849b4",
+        "BranchId": "aaaaaaa2-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "ProductId": "bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbbbbbb",
+        "Price": 6300.0,
+        "Stock": 18
+    },
+    {
+        "Id": "64f8b724-9dd6-488d-b223-9be0a37d160d",
+        "BranchId": "aaaaaaa3-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "ProductId": "bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbbbbbb",
+        "Price": 5700.0,
+        "Stock": 22
+    },
+    {
+        "Id": "94d9cb43-58b5-4320-9ed8-713e7d5d273f",
+        "BranchId": "aaaaaaa1-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "ProductId": "cccccccc-cccc-cccc-cccc-cccccccccccc",
+        "Price": 6500,
+        "Stock": 21
+    },
+    {
+        "Id": "cdda756e-7cdc-49bc-8ce5-c2f7f8fab75a",
+        "BranchId": "aaaaaaa2-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "ProductId": "cccccccc-cccc-cccc-cccc-cccccccccccc",
+        "Price": 6825.0,
+        "Stock": 19
+    },
+    {
+        "Id": "009ba83e-6c71-47d7-882d-d895c63a81b8",
+        "BranchId": "aaaaaaa3-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "ProductId": "cccccccc-cccc-cccc-cccc-cccccccccccc",
+        "Price": 6175.0,
+        "Stock": 23
+    },
+    {
+        "Id": "708aeb65-b09a-4630-bcad-5ed82c271a6b",
+        "BranchId": "aaaaaaa1-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "ProductId": "dddddddd-dddd-dddd-dddd-dddddddddddd",
+        "Price": 7000,
+        "Stock": 22
+    },
+    {
+        "Id": "0562f4b2-1f7c-4f6e-ae2d-51d23f5ca82a",
+        "BranchId": "aaaaaaa2-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "ProductId": "dddddddd-dddd-dddd-dddd-dddddddddddd",
+        "Price": 7350.0,
+        "Stock": 20
+    },
+    {
+        "Id": "3b47a2d7-27b6-4544-aa18-65e834e28972",
+        "BranchId": "aaaaaaa3-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "ProductId": "dddddddd-dddd-dddd-dddd-dddddddddddd",
+        "Price": 6650.0,
+        "Stock": 24
+    },
+    {
+        "Id": "e1c198d4-c1a9-4c3c-b5d2-dcf1724549e4",
+        "BranchId": "aaaaaaa1-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "ProductId": "eeeeeeee-eeee-eeee-eeee-eeeeeeeeeeee",
+        "Price": 7500,
+        "Stock": 23
+    },
+    {
+        "Id": "9687e65a-ddc6-437e-b102-c0acb47a3262",
+        "BranchId": "aaaaaaa2-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "ProductId": "eeeeeeee-eeee-eeee-eeee-eeeeeeeeeeee",
+        "Price": 7875.0,
+        "Stock": 21
+    },
+    {
+        "Id": "deca753c-c1e2-45f5-a09b-a7a782456c0d",
+        "BranchId": "aaaaaaa3-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "ProductId": "eeeeeeee-eeee-eeee-eeee-eeeeeeeeeeee",
+        "Price": 7125.0,
+        "Stock": 25
+    },
+    {
+        "Id": "60f89976-b8d3-463f-8850-2d674f98758d",
+        "BranchId": "aaaaaaa1-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "ProductId": "ffffffff-ffff-ffff-ffff-ffffffffffff",
+        "Price": 8000,
+        "Stock": 24
+    },
+    {
+        "Id": "e5d59d2e-db58-4d03-bebc-1438f3aa4296",
+        "BranchId": "aaaaaaa2-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "ProductId": "ffffffff-ffff-ffff-ffff-ffffffffffff",
+        "Price": 8400.0,
+        "Stock": 22
+    },
+    {
+        "Id": "bd8772c3-86e4-48c1-b0fa-30660b41cde9",
+        "BranchId": "aaaaaaa3-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "ProductId": "ffffffff-ffff-ffff-ffff-ffffffffffff",
+        "Price": 7600.0,
+        "Stock": 26
+    },
+    {
+        "Id": "c648c204-ff1b-4db8-baf5-e7fbc1d377f5",
+        "BranchId": "aaaaaaa1-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "ProductId": "12121212-1212-1212-1212-121212121212",
+        "Price": 8500,
+        "Stock": 25
+    },
+    {
+        "Id": "ff83400f-0a00-44b2-bb1d-350af7e6b4ce",
+        "BranchId": "aaaaaaa2-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "ProductId": "12121212-1212-1212-1212-121212121212",
+        "Price": 8925.0,
+        "Stock": 23
+    },
+    {
+        "Id": "dca040e2-b422-44b7-ab3f-e7d48a9ec983",
+        "BranchId": "aaaaaaa3-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "ProductId": "12121212-1212-1212-1212-121212121212",
+        "Price": 8075.0,
+        "Stock": 27
+    },
+    {
+        "Id": "808ccb6c-3460-4fb2-85a7-ae8a14395623",
+        "BranchId": "aaaaaaa1-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "ProductId": "13131313-1313-1313-1313-131313131313",
+        "Price": 9000,
+        "Stock": 26
+    },
+    {
+        "Id": "e2af5909-4fc6-4676-adac-a1ba31f00b0c",
+        "BranchId": "aaaaaaa2-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "ProductId": "13131313-1313-1313-1313-131313131313",
+        "Price": 9450.0,
+        "Stock": 24
+    },
+    {
+        "Id": "a6b8ba7d-34cb-479c-9890-f68877b69b0e",
+        "BranchId": "aaaaaaa3-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "ProductId": "13131313-1313-1313-1313-131313131313",
+        "Price": 8550.0,
+        "Stock": 28
+    },
+    {
+        "Id": "18496348-27c0-439d-841f-4718702ef09f",
+        "BranchId": "aaaaaaa1-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "ProductId": "14141414-1414-1414-1414-141414141414",
+        "Price": 9500,
+        "Stock": 27
+    },
+    {
+        "Id": "b1ed228b-6f29-4fd0-897c-bf5d50463896",
+        "BranchId": "aaaaaaa2-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "ProductId": "14141414-1414-1414-1414-141414141414",
+        "Price": 9975.0,
+        "Stock": 25
+    },
+    {
+        "Id": "ae06e84e-a1fe-47c0-90c6-f3764a7c8f9e",
+        "BranchId": "aaaaaaa3-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "ProductId": "14141414-1414-1414-1414-141414141414",
+        "Price": 9025.0,
+        "Stock": 29
+    },
+    {
+        "Id": "7eafb5ee-83e7-4e92-9696-39e2ea9926ce",
+        "BranchId": "aaaaaaa1-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "ProductId": "15151515-1515-1515-1515-151515151515",
+        "Price": 10000,
+        "Stock": 28
+    },
+    {
+        "Id": "752a732d-07c4-4674-aaad-44a3aff4d3cf",
+        "BranchId": "aaaaaaa2-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "ProductId": "15151515-1515-1515-1515-151515151515",
+        "Price": 10500.0,
+        "Stock": 26
+    },
+    {
+        "Id": "e73ecf50-b1a9-49d5-b886-7184cfe3b47f",
+        "BranchId": "aaaaaaa3-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "ProductId": "15151515-1515-1515-1515-151515151515",
+        "Price": 9500.0,
+        "Stock": 30
+    },
+    {
+        "Id": "1d7e5779-5a61-490b-9afa-6e161338ceef",
+        "BranchId": "aaaaaaa1-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "ProductId": "16161616-1616-1616-1616-161616161616",
+        "Price": 10500,
+        "Stock": 29
+    },
+    {
+        "Id": "7e9a7309-285f-4a26-ac5e-0f62931c2d32",
+        "BranchId": "aaaaaaa2-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "ProductId": "16161616-1616-1616-1616-161616161616",
+        "Price": 11025.0,
+        "Stock": 27
+    },
+    {
+        "Id": "56eb55b0-1b3c-439a-a53f-f019caf113fe",
+        "BranchId": "aaaaaaa3-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "ProductId": "16161616-1616-1616-1616-161616161616",
+        "Price": 9975.0,
+        "Stock": 31
+    }
+]

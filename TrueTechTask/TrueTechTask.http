@@ -1,0 +1,6 @@
+@TrueTechTask_HostAddress = http://localhost:5096
+
+GET {{TrueTechTask_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

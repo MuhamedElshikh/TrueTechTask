@@ -1,0 +1,17 @@
+[
+    {
+        "Id": "aaaaaaa1-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "Name": "Cairo Branch",
+        "Location": "Nasr City, Cairo"
+    },
+    {
+        "Id": "aaaaaaa2-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "Name": "Alexandria Branch",
+        "Location": "Stanley, Alexandria"
+    },
+    {
+        "Id": "aaaaaaa3-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+        "Name": "Giza Branch",
+        "Location": "Dokki, Giza"
+    }
+]
