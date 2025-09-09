@@ -12,13 +12,26 @@ using System.Threading.Tasks;
 
 namespace Services
     {
-    public class BranchService(IMapper mapper, IUnitOfWork unitOfWork) : IBranchServices
+    public class BranchService(IMapper mapper, IUnitOfWork unitOfWork ) : IBranchServices
         {
         public async Task AddBransh(BranchDto branch)
-            {
-            await unitOfWork.Repository<Branches, Guid>().AddAsync(mapper.Map<Branches>(branch));
+        {
+           
+           var newBranch = mapper.Map<Branches>(branch);
+            await unitOfWork.Repository<Branches, Guid>().AddAsync(newBranch);
             await unitOfWork.SaveChangesAsync();
-            }
+            var allproduct = await unitOfWork.Repository<Product, Guid>().GetAllAsync();
+            var branchProducts = allproduct
+         .Select(p => new BranchProduct(
+             branchId: newBranch.Id,
+             productId: p.Id,
+             price: 0,
+             stock: 0
+         )).ToList();
+            await unitOfWork.Repository<BranchProduct, Guid>().AddRangeAsync(branchProducts);
+            await unitOfWork.SaveChangesAsync();
+        }
+            
 
         public async Task DeleteBranch(Guid id)
             {

@@ -9,7 +9,6 @@ namespace ServicesAbstractions
     public interface IServiceManager
     {
         IAuthServices AuthServices { get; }
-        ICacheServices CacheServices { get; }
         IProductServices ProductServices { get; }
         ICartServices CartServices { get; }
         IOrderServices OrderServices { get; }

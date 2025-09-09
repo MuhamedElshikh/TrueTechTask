@@ -20,25 +20,21 @@ namespace Services
             {
             if ( product == null ) throw new NotFoundExeption("Resource not found");
 
-            var branches = await unitOfWork.Repository<Branches, Guid>().GetAllAsync();
-            if (branches == null || !branches.Any())throw new NotFoundExeption("Resource not found");
-
-            if ( product.BranchProducts == null || !product.BranchProducts.Any() )
-                throw new NotFoundExeption("Product must be associated with at least one branch");
-
-            foreach ( var branchProduct in product.BranchProducts )
-                {
-                if ( !branches.Any(b => b.Id == branchProduct.BranchId) )
-                    throw new BranchNotFoundException(branchProduct.BranchId);
-                }
             var newProduct = mapper.Map<Product>(product);
             if (newProduct.PictureUrl is not null)
             {
                 newProduct.PictureUrl =  _attachementServises.Upload(product.PictureUrl, "images");
             }
             await unitOfWork.Repository<Product, Guid>().AddAsync(newProduct);
+            var allbranch = unitOfWork.Repository<BranchProduct, Guid>().GetAllAsync();
+            var branchproduct = newProduct.BranchProducts.Select(p => new BranchProduct(
+                branchId: p.Id,
+                productId: newProduct.Id,
+                stock: 0,
+                price: 0
+                )).ToList();
+            await unitOfWork.Repository<BranchProduct, Guid>().AddRangeAsync(branchproduct);
             await unitOfWork.SaveChangesAsync();
-
             }
 
         public async Task DeleteProductAsync(Guid productId)
@@ -104,11 +100,23 @@ namespace Services
 
             }
 
-        public async Task UpdateProductAsync(Guid id, ProductsDto product)
+        public async Task UpdateProductAsync(Guid id,Guid branchid, ProductsDto product)
             {
-            var existingProduct = await unitOfWork.Repository<Product, Guid>().GetBYIdAsync(id);
-            if ( existingProduct == null ) throw new ProductNotFoundException(id);
-            mapper.Map(product , existingProduct);
+
+            var newProduct = mapper.Map<Product>(product);
+            if (newProduct.PictureUrl is not null)
+            {
+                newProduct.PictureUrl = _attachementServises.Upload(product.PictureUrl, "images");
+            }
+            await unitOfWork.Repository<Product, Guid>().Update(newProduct);
+            var allbranch = unitOfWork.Repository<BranchProduct, Guid>().GetAllAsync();
+            var branchproduct = newProduct.BranchProducts.Select(p => new BranchProduct(
+                branchId: p.Id,
+                productId: newProduct.Id,
+                stock: 0,
+                price: 0
+                )).ToList();
+            await unitOfWork.Repository<BranchProduct, Guid>().AddRangeAsync(branchproduct);
             await unitOfWork.SaveChangesAsync();
 
             }

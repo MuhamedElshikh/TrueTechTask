@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using Microsoft.AspNetCore.Http;
 
 namespace Shared
 {
@@ -23,7 +24,7 @@ namespace Shared
         public Guid Id { get; set; }
         public string Name { get; set; }
         public string Description { get; set; }
-        public string PictureUrl { get; set; }
+        public IFormFile PictureUrl { get; set; }
         public List<BranchProductDto> BranchProducts { get; set; }
     }
 }

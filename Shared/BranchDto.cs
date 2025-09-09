@@ -9,6 +9,7 @@ namespace Shared
 {
     public class BranchDto
     {
+        
         [Required]
         public string Name { get; set; }
         [Required]

@@ -48,7 +48,7 @@ namespace TrueTechTask
             builder.Services.AddScoped<IServiceManager, ServiceManager>();
             builder.Services.AddScoped<IUnitOfWork, UnitOfWork>();
             builder.Services.AddScoped<ICartRepository, CartRepository>();
-            builder.Services.AddScoped<ICacheRepository, CacheRepository>();
+            //builder.Services.AddScoped<ICacheRepository, CacheRepository>();
             builder.Services.AddScoped<IAttachementServises, AttachementServises>();
             // Configure JWT options
             builder.Services.Configure<JwtOptions>(builder.Configuration.GetSection("JwtOptions"));

@@ -37,7 +37,7 @@ namespace Services
                 if (branch == null) throw new BranchProductNotFoundExeption(item.ProductId, branch.Branch.Name);
                 if (branch.Stock < item.Quantity) throw new OutOfStokExpeption(item.ProductId);
 
-                orderItems.Add(new OrderItem(item.ProductId, item.Quantity, branch.Price));
+                orderItems.Add(new OrderItem(item.ProductId, item.Quantity, branch.Price ,item.Name ,item.PictureUrl));
             }
 
             var totalAmount = orderItems.Sum(i => i.Quantity * i.UnitPrice);
@@ -50,8 +50,20 @@ namespace Services
             var orderEntity = new Orders(userEmail, cart.BranchId, totalAmount, orderItems, shippingAddress);
 
             await unitOfWork.Repository<Orders, Guid>().AddAsync(orderEntity);
-            await unitOfWork.SaveChangesAsync();
+            foreach(var produt in orderItems) 
+            {
+                var spec = new ProductWithBranchesSpecification(produt.ProductId);
 
+                var product = (await unitOfWork.Repository<Product, Guid>().GetAllAsync(spec))
+                              .FirstOrDefault();
+
+                var branchProduct = product.BranchProducts
+                                           .FirstOrDefault(bp => bp.BranchId == cart.BranchId);
+                branchProduct.Stock -= produt.Quantity;
+                unitOfWork.Repository<BranchProduct,Guid>().Update(branchProduct);
+            }
+            cartRepository.ClearCartAsync(userEmail);
+            await unitOfWork.SaveChangesAsync();
             return mapper.Map<OrderResultDto>(orderEntity);
         }
 
@@ -70,7 +82,7 @@ namespace Services
                 if (branch == null) throw new BranchProductNotFoundExeption(item.ProductId,branch.Branch.Name);
                 if (branch.Stock < item.Quantity) throw new OutOfStokExpeption(item.ProductId);
 
-                orderItems.Add(new OrderItem(item.ProductId, item.Quantity, branch.Price));
+                orderItems.Add(new OrderItem(item.ProductId, item.Quantity, branch.Price ,item.ProductName ,item.PictureUrl));
             }
             var result = mapper.Map<OrderResultDto>(order);
             return result;
@@ -82,6 +94,11 @@ namespace Services
 
             var orders = await unitOfWork.Repository<Orders, Guid>().GetAllAsync(spec);
             if (orders == null) throw new Exception("No orders found for this user");
+            foreach (var order in orders)
+            {
+               
+            }
+
             var result = mapper.Map<IEnumerable<OrderResultDto>>(orders);
             return result;
         }

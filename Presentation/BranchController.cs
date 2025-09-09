@@ -1,6 +1,5 @@
 ﻿using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
-using Presentation.Attributes;
 using ServicesAbstractions;
 using Shared;
 using System;
@@ -18,7 +17,6 @@ namespace Presentation
         {
 
         [HttpGet]
-        [Cache(60)]
         public async Task<IActionResult> GetAllBranches()
             {
             var branches = await serviceManager.BranchServices.GetAllBranshs();

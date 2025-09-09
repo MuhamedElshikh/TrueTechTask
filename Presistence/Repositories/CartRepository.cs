@@ -16,6 +16,7 @@ namespace Presistence.Repositories
         public async Task<bool> ClearCartAsync(string Id)
         {
             return await _database.KeyDeleteAsync(Id);
+            
 
         }
 
@@ -46,6 +47,34 @@ namespace Presistence.Repositories
 
             var updatedCart = await GetCartAsync(cart.Id);
             return updatedCart;
+        }
+        public async Task<Cart> RemoveCartItem(string cartId , Guid productid)
+        {
+            var redisValue = await _database.StringGetAsync(cartId);
+            if (redisValue.IsNullOrEmpty) return null;
+
+            var cart = JsonSerializer.Deserialize<Cart>(redisValue);
+            if (cart == null) return null;
+
+            var items = cart.Items?.ToList() ?? new List<CartItems>();
+
+            var itemToRemove = items.FirstOrDefault(i => i.ProductId == productid);
+            if (itemToRemove != null)
+            {
+                items.Remove(itemToRemove);
+                cart.Items = items;
+            }
+
+            if (cart.Items == null || !cart.Items.Any())
+            {
+                await _database.KeyDeleteAsync(cartId);
+                return null; 
+            }
+
+            var serializedCart = JsonSerializer.Serialize(cart);
+            await _database.StringSetAsync(cartId, serializedCart, TimeSpan.FromDays(30));
+
+            return cart;
         }
     }
 }

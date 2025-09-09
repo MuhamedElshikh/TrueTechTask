@@ -45,15 +45,12 @@ namespace Presistence
             if (!_context.Products.Any())
             {
 
-                // Read the JSON file containing the product types data
-                //..\Infrastructure\Presistence\Data\Seeding\types.json
+               
                 var ProductsData = await File.ReadAllTextAsync(@"..\Presistence\Data\Seeding\products.json");
 
-                // Deserialize the JSON data into a list of ProductType objects
                 var products = JsonSerializer.Deserialize<List<Product>>(ProductsData);
                 if (products is not null && products.Any())
                 {
-                    // Add the product types to the database context
                     await _context.Products.AddRangeAsync(products);
                     await _context.SaveChangesAsync();
                 }
@@ -62,15 +59,11 @@ namespace Presistence
             if (!_context.Branches.Any())
             {
 
-                // Read the JSON file containing the product types data
-                //..\Infrastructure\Presistence\Data\Seeding\types.json
                 var BranchData = await File.ReadAllTextAsync(@"..\Presistence\Data\Seeding\branches.json");
 
-                // Deserialize the JSON data into a list of ProductType objects
                 var Branch = JsonSerializer.Deserialize<List<Branches>>(BranchData);
                 if (Branch is not null && Branch.Any())
                 {
-                    // Add the product types to the database context
                     await _context.Branches.AddRangeAsync(Branch);
                     await _context.SaveChangesAsync();
                 }
@@ -85,7 +78,6 @@ namespace Presistence
                 var branchProducts = JsonSerializer.Deserialize<List<BranchProduct>>(branchProductsData);
                 if (branchProducts is not null && branchProducts.Any())
                 {
-                    // Add the product types to the database context
                     await _context.BranchProducts.AddRangeAsync(branchProducts);
                     await _context.SaveChangesAsync();
                 }

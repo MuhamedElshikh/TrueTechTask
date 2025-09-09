@@ -21,13 +21,13 @@ namespace Presistence.Repositories
             {
             await _Context.AddAsync(entity);
             }
-        public async void Update(TEntity entity)
+        public void Update(TEntity entity)
             {
             _Context.Update(entity);
 
             }
 
-        public async void Delete(TEntity entity)
+        public void Delete(TEntity entity)
             {
             _Context.Remove(entity);
             }
@@ -71,12 +71,12 @@ namespace Presistence.Repositories
                     .ThenInclude(bp => bp.Product)
                     .FirstOrDefaultAsync(p => p.Id.Equals(id)) as TEntity;
                 }
-            if (typeof(TEntity) == typeof(Orders))
-            {
+            if ( typeof(TEntity) == typeof(Orders) )
+                {
                 return await _Context.Orders
                     .Include(o => o.OrderItems)
                     .FirstOrDefaultAsync(p => p.Id.Equals(id)) as TEntity;
-            }
+                }
 
             return await _Context.Set<TEntity>().FindAsync(id);
             }
@@ -87,5 +87,10 @@ namespace Presistence.Repositories
             {
             return SpecificationEvaluator.GetQuery(_Context.Set<TEntity>(), spec);
             }
+        public async Task AddRangeAsync(List<TEntity> entities)
+        {
+            await _Context.AddRangeAsync(entities);
+            await _Context.SaveChangesAsync();
         }
+    }
     }

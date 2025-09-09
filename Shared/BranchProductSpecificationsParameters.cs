@@ -12,7 +12,7 @@ namespace Shared
         public Guid? ProductId { get; set; }
 
         private int _pageIndex = 1;
-        private int _pageSize = 10;
+        private int _pageSize = 100;
 
         public int PageIndex
         {

@@ -5,22 +5,21 @@ using System.Text;
 using System.Threading.Tasks;
 
 namespace Shared
-{
-    public class CartDto
     {
+    public class CartDto
+        {
         public CartDto()
-        {
+            {
 
-        }
-        public CartDto(string id )
-        {
+            }
+        public CartDto(string id)
+            {
             Id = id;
-            
-        }
-       
+
+            }
+
         public string Id { get; set; }
-       
         public Guid BranchId { get; set; }
         public List<CartItemDto> CartItems { get; set; }
+        }
     }
-}
